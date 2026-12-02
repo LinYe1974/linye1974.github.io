@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lin Ye, Ph.D. — research informatics, cheminformatics, and computational toxicology.">
+  <title>Lin Ye, Ph.D. | Research Informatics</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #f6f5ef;
+      --ink: #172b2d;
+      --muted: #4c6263;
+      --accent: #156860;
+      --line: #c9d6ce;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font: 1rem/1.65 system-ui, sans-serif;
+    }
+
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:hover { text-decoration-thickness: 2px; }
+
+    .wrap {
+      width: min(100% - 2.5rem, 64rem);
+      margin-inline: auto;
+    }
+
+    header {
+      background: #e7eee6;
+      border-bottom: 1px solid var(--line);
+      padding: clamp(2.5rem, 8vw, 6rem) 0 1.8rem;
+    }
+
+    h1, h2 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      line-height: 1.1;
+      margin: 0;
+    }
+
+    h1 { font-size: clamp(3rem, 8vw, 6rem); letter-spacing: -.045em; }
+    h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); }
+    h3 { font-size: 1.08rem; line-height: 1.4; margin: 0; }
+    p, ul { margin: .55rem 0 0; }
+    ul { padding-inline-start: 1.3rem; }
+    li + li { margin-top: .2rem; }
+
+    .role {
+      font-size: clamp(1.1rem, 3vw, 1.4rem);
+      font-weight: 650;
+      margin-top: .8rem;
+    }
+
+    .affiliation, .date, .detail { color: var(--muted); }
+    .affiliation { max-width: 52ch; }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .55rem 1.35rem;
+      margin-top: 1.8rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+    }
+
+    main { padding-block: 1rem 3rem; }
+
+    section {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2.6fr);
+      gap: 1rem 2.8rem;
+      padding-block: clamp(2rem, 5vw, 3.25rem);
+      border-bottom: 1px solid var(--line);
+    }
+
+    section > div > :first-child { margin-top: 0; }
+
+    .entries { list-style: none; padding: 0; }
+    .entries > li + li {
+      border-top: 1px solid var(--line);
+      margin-top: 1.15rem;
+      padding-top: 1.15rem;
+    }
+
+    .date {
+      display: block;
+      font-size: .88rem;
+      font-weight: 650;
+      margin: 0 0 .25rem;
+    }
+
+    .detail { font-size: .95rem; margin-top: .25rem; }
+
+    @media (max-width: 43rem) {
+      section { grid-template-columns: minmax(0, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Lin Ye, Ph.D.</h1>
+      <p class="role">Informatics Development &amp; Scientific Programming</p>
+      <p class="affiliation">National Center for Advancing Translational Sciences (NCATS), National Institutes of Health (NIH)</p>
+      <p><a href="mailto:lin.ye2@nih.gov">lin.ye2@nih.gov</a></p>
+      <nav aria-label="Page sections">
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="research" aria-labelledby="research-heading">
+      <h2 id="research-heading">Research</h2>
+      <div>
+        <p>I develop informatics workflows for drug and probe discovery, with a focus on cheminformatics, quantitative high-throughput screening (qHTS), and computational toxicology. My work at NCATS has supported the Antiviral Program for Pandemics (APP), the Helping to End Addiction Long-term Initiative (HEAL), and Toxicology in the 21st Century (Tox21).</p>
+        <ul>
+          <li>Binary and continuous quantitative structure–activity relationship (QSAR) modeling, chemical similarity search, and data mining</li>
+          <li>Screening data curation, statistical analysis, and chemical structure analysis</li>
+          <li>Prediction of toxicity and physicochemical properties, including liver injury, cardiotoxicity, chromosomal aberrations, and lipophilicity</li>
+        </ul>
+        <p><strong>Tools:</strong> R, Python, KNIME, StarDrop, MOE, Leadscope, and MATLAB.</p>
+      </div>
+    </section>
+
+    <section id="experience" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Experience</h2>
+      <div>
+        <ol class="entries">
+          <li>
+            <p class="date">2024–present</p>
+            <h3>Enterovirus D68 (EV-D68) screening</h3>
+            <p>Support screening for small-molecule inhibitors in an EV-D68 research program.</p>
+          </li>
+          <li>
+            <p class="date">2022–2024</p>
+            <h3>Antiviral Program for Pandemics</h3>
+            <p class="detail">NCATS, NIH</p>
+            <p>Curated antiviral screening data, analyzed chemical structures to identify chemotypes, and used statistical analysis to support compound selection for follow-up. Developed QSAR models for compound activity, potency, and efficacy.</p>
+          </li>
+          <li>
+            <p class="date">2022–2024</p>
+            <h3>Helping to End Addiction Long-term Initiative</h3>
+            <p class="detail">NCATS, NIH</p>
+            <p>Analyzed screening data for receptors, ion channels, and enzymes. Supported assay development, hit analysis, and lead optimization. Developed a workflow integrating chemical similarity search, target modeling, QSAR, ADME property prediction, and virtual screening.</p>
+          </li>
+          <li>
+            <p class="date">2018–2022</p>
+            <h3>Toxicology in the 21st Century</h3>
+            <p class="detail">NCATS, NIH</p>
+            <p>Studied how compound quality affects cell-based qHTS data and developed QSAR models to predict drug-induced liver injury and cardiotoxicity from cell-based assay data.</p>
+          </li>
+          <li>
+            <p class="date">2009–2012</p>
+            <h3>Chemical Evaluation and Risk Estimation System</h3>
+            <p class="detail">Office of Food Additive Safety, U.S. Food and Drug Administration</p>
+            <p>Reviewed evidence on mechanisms of chromosomal aberrations, curated training data, and developed mechanism-based QSAR models. Also contributed to the regulatory review of Food Contact Notifications.</p>
+          </li>
+          <li>
+            <p class="date">2007–2009</p>
+            <h3>Postdoctoral Research Associate</h3>
+            <p class="detail">School of Pharmacy, University of North Carolina at Chapel Hill</p>
+            <p>Developed k-nearest-neighbor QSAR models for cytotoxicity, aquatic toxicity, rodent toxicity, and the cellular uptake of imaging nanoparticles.</p>
+          </li>
+          <li>
+            <p class="date">2001–2007</p>
+            <h3>Graduate Research Assistant</h3>
+            <p class="detail">University of Missouri–Kansas City</p>
+            <p>Developed quantum mechanics–based QSAR models to predict properties of candidate monomers for dental and bone biomaterials.</p>
+          </li>
+          <li>
+            <p class="date">1996–2000</p>
+            <h3>Engineering Assistant</h3>
+            <p class="detail">Chemical Engineering Research Institute of Henan Province, China</p>
+            <p>Evaluated the environmental impacts of chemical manufacturing facilities through process analysis and pollutant prediction.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <div>
+        <ul class="entries">
+          <li>
+            <p class="date">2007</p>
+            <h3>Ph.D. in Chemistry</h3>
+            <p class="detail">University of Missouri–Kansas City</p>
+          </li>
+          <li>
+            <p class="date">1996</p>
+            <h3>B.S. in Chemical Engineering</h3>
+            <p class="detail">Zhengzhou University, China</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
